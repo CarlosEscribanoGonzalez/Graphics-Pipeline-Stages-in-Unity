@@ -3,7 +3,7 @@
 * **Context:** Master's Degree Project
 
 ## Overview
-Unity project (Built-in Render Pipeline) built to explore the different stages of the graphics pipeline in HLSL, with special emphasis on **geometry shaders**, **tessellation** and **compute shaders**. The result is an interactive sunset island with animated seagulls, fishes, ocean and grass.
+Unity project (Built-in Render Pipeline) built to explore the different stages of the graphics pipeline in **HLSL**, with special emphasis on **geometry shaders**, **tessellation** and **compute shaders**. The result is an interactive sunset island with animated seagulls, fishes, ocean and grass.
 
 ## Features
 ### Billboard entities with geometry shaders
@@ -30,7 +30,7 @@ Unity project (Built-in Render Pipeline) built to explore the different stages o
 </p>
 
 ### Procedural grass with geometry and tesellation shaders
-* Geometry shader that grows a blade of grass from every triangle of the surface, with tessellation to control how dense the grass is (uniform factor)
+* Geometry shader that grows a blade of grass from every triangle of the surface, with tessellation to control how dense the grass is
 * Curved blades, with configurable curvature and forward lean
 * Blades are oriented using the surface's tangent space, so they grow along the surface normal
 * Wind driven by a scrolling distortion map with adjustable frequency and strength
@@ -50,7 +50,7 @@ Unity project (Built-in Render Pipeline) built to explore the different stages o
 </p>
 
 ### Interactive puddle simulated with the wave equation
-* Water surface simulated (fixed timestep) in real time by solving the 2D wave equation on a grid of cells, with the mesh generated procedurally
+* Water surface simulated (fixed time step) in real time by solving the 2D wave equation on a grid of cells, with the mesh generated procedurally
 * Every footstep of the player over the puddle spawns a Gaussian-shaped ripple that propagates, reflects and fades out
 * Configurable resolution, propagation speed, damping and ripple size and strength
 * Mesh normals recalculated every frame so the lighting follows the ripples
