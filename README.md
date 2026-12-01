@@ -1,6 +1,10 @@
 ## Project Information
 * **Creation date**: May 24, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
+* **Team Size**: 2
+* **Roles**:
+  * Carlos Escribano: Programming
+  * Juan De Carlos: 3D Art & SFX
 
 ## Overview
 Unity project (Built-in Render Pipeline) built to explore the different stages of the graphics pipeline in **HLSL**, with special emphasis on **geometry shaders**, **tessellation** and **compute shaders**. The result is an interactive sunset island with animated seagulls, fishes, ocean and grass.
